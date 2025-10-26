@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExploreBetta</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="left-navbar">
+        <div class="logo">
+          <div>
+            <span class="material-symbols-outlined"> flight </span>
+          </div>
+        </div>
+        <p>ExploreBetta</p>
+      </div>
+      <div class="middle-navbar">
+        <a class="active" href="">Home</a>
+        <a href="">Destinations</a>
+        <a href="">Packages</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+      </div>
+      <div class="right-navbar">
+        <div class="language"></div>
+        <button>Book Now</button>
+      </div>
+      <div class="hamburger">
+        <span class="material-symbols-outlined"> menu </span>
+      </div>
+    </div>
+
+    <div class="hero-section">
+      <div class="hero-text">
+        <p class="header-text-hero-section">Discover Your Next Adventure</p>
+        <p class="subtext-hero-section">
+          Explore breathtaking destinations around the world and create
+          unforgettable memories
+        </p>
+      </div>
+      <div class="hero-search">
+        <div class="search-container">
+          <div class="destination">
+            <label for="destination">Destination</label>
+            <div>
+              <input id="destination" type="text" placeholder="Where to?" />
+            </div>
+          </div>
+
+          <div class="travel-type">
+            <label for="type">Travel Type</label>
+            <div>
+              <select name="type" id="type">
+                <option value="select">Select type</option>
+                <option value="flight">Flight</option>
+                <option value="hotel">Hotels</option>
+                <option value="tours">Tours</option>
+                <option value="packages">Packages</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="date">
+            <label for="date">Check in Date</label>
+            <div>
+              <input id="date" type="date" placeholder="Where to?" />
+            </div>
+          </div>
+
+          <div class="guests">
+            <label for="type">Guests</label>
+            <div>
+              <select title="guest" name="guest" id="guest">
+                <option value="select">Select guests</option>
+                <option value="flight">1 Guest</option>
+                <option value="hotel">2 Guests</option>
+                <option value="tours">3 Guests</option>
+                <option value="packages">4 Guests</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <button>Start Exploring</button>
+      </div>
+    </div>
+
+    <div class="popular-destination">
+      <div class="top-popular-destination">
+        <p class="header-popular-destination">Popular Destinations</p>
+        <p class="subtext-popular-destination">
+          Discover the most sought-after travel destinations around the world
+        </p>
+      </div>
+      <div class="popular-destination-cards-container">
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p>24 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Paris, France</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$799</p>
+                <a href="">View More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/bali.jpeg" alt="" />
+            <p>18 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Bali, Indonesia</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$649</p>
+                <a href="">View More </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/santorini.jpeg" alt="" />
+            <p>16 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Santorini, Greece</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$899</p>
+                <a href="">View More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/dubai.jpeg" alt="" />
+            <p>22 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Tokyo, Japan</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$1,099</p>
+                <a href="">View More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/tokyo.jpeg" alt="" />
+            <p>14 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Dubai, UAE</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$949</p>
+                <a href="">View More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="popular-destination-card">
+          <div class="card-image">
+            <img src="./images/iceland.jpeg" alt="" />
+            <p>12 tours</p>
+          </div>
+          <div class="card-contents">
+            <p>Iceland</p>
+            <div class="price">
+              <p class="price-range">Starting from</p>
+              <div>
+                <p class="amount">$1,299</p>
+                <a href="">View More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="special-destination">
+      <div class="top-popular-destination">
+        <p class="header-popular-destination">Special Offers & Packages</p>
+        <p class="subtext-popular-destination">
+          Limited time deals on unforgettable travel experiences
+        </p>
+      </div>
+      <div class="special-destination-cards-container">
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="special-destination-card">
+          <div class="special-card-image">
+            <img src="./images/paris.jpeg" alt="" />
+            <p class="days">8 days</p>
+            <p class="percent">30% OFF</p>
+          </div>
+          <div class="card-contents">
+            <div class="country-state">
+              <p class="country">Asian Adventure</p>
+              <p class="price-range">Thailand & Vietnam</p>
+            </div>
+            <div class="price">
+              <p class="old-price">$1099</p>
+              <div>
+                <p class="amount">$799</p>
+                <button>View More</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-section">
+      <div class="top-testimonial-section">
+        <p class="header-popular-destination">What Our Travelers Say</p>
+        <p class="subtext">
+          Join thousands of satisfied travelers who have experienced the journey
+          of a lifetime
+        </p>
+      </div>
+
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <div class="top-section">
+            <div class="star">
+              <span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span>
+            </div>
+            <div class="quote">
+              <span class="material-symbols-outlined"> format_quote </span>
+            </div>
+          </div>
+          <p>
+            "ExploreBetta made our dream vacation to Greece unforgettable! The
+            entire experience was seamless from booking to returning home.
+            Highly recommend!"
+          </p>
+          <div class="person">
+            <img src="./images/bali.jpeg" alt="user picture" />
+            <div class="name-location">
+              <p class="name">Sarah Johnson</p>
+              <p class="location">New York, USA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="top-section">
+            <div class="star">
+              <span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span>
+            </div>
+            <div class="quote">
+              <span class="material-symbols-outlined"> format_quote </span>
+            </div>
+          </div>
+          <p>
+            "Amazing service and incredible destinations! The team went above
+            and beyond to ensure our family had the perfect holiday. Will
+            definitely book again."
+          </p>
+          <div class="person">
+            <img src="./images/dubai.jpeg" alt="user picture" />
+            <div class="name-location">
+              <p class="name">Micheal Chan</p>
+              <p class="location">Singapore</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <div class="top-section">
+            <div class="star">
+              <span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span
+              ><span class="material-symbols-outlined"> kid_star </span>
+            </div>
+            <div class="quote">
+              <span class="material-symbols-outlined"> format_quote </span>
+            </div>
+          </div>
+          <p>
+            "The best travel agency I've ever worked with! They handled
+            everything perfectly and the destinations exceeded all expectations.
+            Thank you ExploreBetta!"
+          </p>
+          <div class="person">
+            <img src="./images/iceland.jpeg" alt="user picture" />
+            <div class="name-location">
+              <p class="name">Emma Rodriguez</p>
+              <p class="location">Madrid, Spain</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter-section">
+      <div class="newsletter">
+        <div class="icon">
+          <span class="material-symbols-outlined"> mail </span>
+        </div>
+        <p class="header-popular-destination">Never Miss a Deal</p>
+        <p class="subtext">
+          Subscribe to our newsletter and get exclusive travel deals,
+          destination guides, and special offers delivered to your inbox.
+        </p>
+        <div class="input">
+          <input type="text" placeholder="Enter your email address" />
+          <button type="submit">
+            Submit
+            <span class="material-symbols-outlined"> flight_takeoff </span>
+          </button>
+        </div>
+        <a>We respect your privacy. Unsubscribe at any time.</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="top-footer">
+        <div class="footer1">
+          <div class="top">
+            <div class="left-navbar">
+              <div class="left-navbar-icon">
+                <span class="material-symbols-outlined"> flight </span>
+              </div>
+              <h4>ExploreBetta</h4>
+            </div>
+          </div>
+
+          <p>
+            Your trusted partner in creating unforgettable travel experiences
+            around the world.
+          </p>
+
+          <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer1">
+          <div class="top">
+            <h4>Quick Links</h4>
+          </div>
+
+          <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Destinations</a>
+            <a href="#">Packages</a>
+            <a href="#">About</a>
+            <a href="#">Contacts</a>
+          </div>
+        </div>
+
+        <div class="footer1">
+          <div class="top">
+            <h4>Services</h4>
+          </div>
+
+          <div class="links">
+            <a href="#">Flight Booking</a>
+            <a href="#">Hotel Reservation</a>
+            <a href="#">Tour Guides</a>
+            <a href="#">Travel Insurance</a>
+            <a href="#">Car Rental</a>
+          </div>
+        </div>
+
+        <div class="footer1">
+          <div class="top">
+            <h4>Contact Us</h4>
+          </div>
+
+          <div class="links">
+            <div class="icon-text">
+              <div>
+                <span class="material-symbols-outlined"> location_on </span>
+              </div>
+              <p>222 ExploreBetta, Anywhere City, HV 34555</p>
+            </div>
+            <div class="icon-text">
+              <div>
+                <span class="material-symbols-outlined"> phone_in_talk </span>
+              </div>
+              <p>+1 (222) 333 4444</p>
+            </div>
+
+            <div class="icon-text">
+              <div><span class="material-symbols-outlined"> mail </span></div>
+              <p>info@ExploreBetta.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <div class="footer-bottom">
+        <div class="left">
+          <p>© 2025 ExploreBetta. All rights reserved.</p>
+        </div>
+        <div class="bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div> -->
+    </div>
+  </body>
+</html>
+</body>
+</html>
